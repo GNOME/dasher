@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PAKET VERSİYASI\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/dasher/issues/\n"
-"POT-Creation-Date: 2025-05-10 11:29+0000\n"
-"PO-Revision-Date: 2025-05-11 02:29+0000\n"
+"POT-Creation-Date: 2023-03-04 16:14+0000\n"
+"PO-Revision-Date: 2026-12-14 11:08+0400\n"
 "Last-Translator: Ramal Rəhimov <jhonaluman@gmail.com>\n"
 "Language-Team: Azerbaijani <contact@azlinux.org>\n"
 "Language: az\n"
@@ -18,17 +18,17 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: Data/dasher.desktop.in.in:3 Data/GUI/dasher.traditional.ui:196
-#: Src/Gtk2/dasher_main.cpp:736
+#: Data/dasher.desktop.in.in:2 Data/GUI/dasher.traditional.ui:196
 msgid "Dasher"
 msgstr "Dasher"
 
-#: Data/dasher.desktop.in.in:4
+#: Data/dasher.desktop.in.in:3
 msgid "Predictive text entry"
 msgstr "Proqnozlaşdırıcı mətn daxil etmə"
 
-#: Data/dasher.desktop.in.in:5
+#: Data/dasher.desktop.in.in:4
 msgid "Enter text without a keyboard"
 msgstr "Klaviaturasız mətn daxil etmə"
 
@@ -52,6 +52,7 @@ msgstr "Əlifba Seçimi"
 msgid "Language Model"
 msgstr "Dil Modeli"
 
+#. PPM = Prediction by Partial Match, a statistical language model.
 #: Data/GUI/dasher.preferences.ui:128
 msgid "Standard letter-based PPM"
 msgstr "Standart hərf əsaslı PPM"
@@ -60,6 +61,7 @@ msgstr "Standart hərf əsaslı PPM"
 msgid "Word-based model"
 msgstr "Söz əsaslı model"
 
+#. PPM = Prediction by Partial Match, a statistical language model.
 #: Data/GUI/dasher.preferences.ui:158
 msgid "Mixture model (PPM/dictionary)"
 msgstr "Qarışıq model (PPM/lüğət)"
@@ -78,25 +80,29 @@ msgstr "Dil modeli yazdıqca uyğunlaşır."
 
 #: Data/GUI/dasher.preferences.ui:257
 msgid "Smoothing"
-msgstr "Hamırlama"
+msgstr "Hamarlaşdırma"
 
+#. Line wrapping not necessary, but looks better for English
 #: Data/GUI/dasher.preferences.ui:280
 msgid ""
 "Use this control to adjust the relative sizes of the\n"
 "letter boxes. Note that selecting high values will slow\n"
 "your writing speed."
 msgstr ""
-"Bu idarəetmə vasitəsindən hərf qutularının nisbi ölçülərini tənzimləmək üçün istifadə edin.\n"
+"Bu idarəetmə vasitəsindən hərf qutularının nisbi ölçülərini tənzimləmək üçün "
+"istifadə edin.\n"
 "Qeyd edin ki, yüksək dəyərlər seçmək yazma sürətinizi yavaşlada bilər."
 
 #: Data/GUI/dasher.preferences.ui:322
 msgid "Direction"
 msgstr "İstiqamət"
 
+#. The default display orientation for the selected alphabet, i.e., left to right for English, right to left for Arabic, etc.
 #: Data/GUI/dasher.preferences.ui:344
 msgid "Alphabet Default"
 msgstr "Əlifba Defoltu"
 
+#. This means that you always want to write left-to-right regardless of the normal direction for the alphabet you are using
 #: Data/GUI/dasher.preferences.ui:359
 msgid "Always Left-to-Right"
 msgstr "Həmişə Soldan-Sağa"
@@ -117,9 +123,10 @@ msgstr "Həmişə Aşağıdan-Yuxarıya"
 msgid "_Language"
 msgstr "_Dil"
 
+#. The way in which you would like to control dasher, e.g., using buttons for up/down, buttons for select, etc.
 #: Data/GUI/dasher.preferences.ui:463
 msgid "Control Style"
-msgstr "İdarəetmə Stili"
+msgstr "İdarəetmə stili"
 
 #: Data/GUI/dasher.preferences.ui:510 Data/GUI/dasher.preferences.ui:588
 msgid "Options"
@@ -127,7 +134,7 @@ msgstr "Seçimlər"
 
 #: Data/GUI/dasher.preferences.ui:541
 msgid "Input Device"
-msgstr "Daxiletmə Cihazı"
+msgstr "Daxiletmə cihazı"
 
 #: Data/GUI/dasher.preferences.ui:615
 msgid "Speed"
@@ -157,6 +164,7 @@ msgstr "Siçan mövqeyi ilə başla:"
 msgid "Pause outside of canvas"
 msgstr "Kətan xaricində pauza et"
 
+#. Abbreviation for Control Style
 #: Data/GUI/dasher.preferences.ui:805
 msgid "C_ontrol"
 msgstr "İ_darəetmə"
@@ -202,8 +210,8 @@ msgid "Small font"
 msgstr "Kiçik şrift"
 
 #: Data/GUI/dasher.preferences.ui:1055
-msgid "Large font"
-msgstr "Böyük şrift"
+msgid "Large font "
+msgstr "Böyük şrift "
 
 #: Data/GUI/dasher.preferences.ui:1072
 msgid "Very large font"
@@ -235,7 +243,7 @@ msgstr "İdarəetmə rejimi"
 
 #: Data/GUI/dasher.preferences.ui:1235
 msgid "Copy All on stop"
-msgstr "Dayanarkən hamısını kopyala"
+msgstr "Dayanarkən hamısını köçür"
 
 #: Data/GUI/dasher.preferences.ui:1251
 msgid "Speak All on stop"
@@ -309,7 +317,7 @@ msgstr "Fayla ə_lavə et…"
 msgid "_Import Training Text…"
 msgstr "Təlim Mətnini İdxal Et…"
 
-#: Data/GUI/dasher.traditional.ui:65 Src/Gtk2/dasher_main.cpp:835
+#: Data/GUI/dasher.traditional.ui:65
 msgid "Quit"
 msgstr "Çıx"
 
@@ -323,11 +331,11 @@ msgstr "Kəs"
 
 #: Data/GUI/dasher.traditional.ui:84
 msgid "Copy"
-msgstr "Kopyala"
+msgstr "Köçür"
 
 #: Data/GUI/dasher.traditional.ui:90
 msgid "Copy _All"
-msgstr "Hamısını _Kopyala"
+msgstr "Hamısını _köçür"
 
 #: Data/GUI/dasher.traditional.ui:97
 msgid "Paste"
@@ -343,7 +351,7 @@ msgstr "Tərcihlər"
 
 #: Data/GUI/dasher.traditional.ui:112
 msgid "_Help"
-msgstr "_Kömək"
+msgstr "_Yardım"
 
 #: Data/GUI/dasher.traditional.ui:118
 msgid "_Contents…"
@@ -351,14 +359,13 @@ msgstr "_Məzmun…"
 
 #: Data/GUI/dasher.traditional.ui:119
 msgid "Help"
-msgstr "Kömək"
+msgstr "Yardım"
 
 #: Data/GUI/dasher.traditional.ui:127
 msgid "_About…"
 msgstr "_Haqqında…"
 
 #: Data/GUI/dasher.traditional.ui:134
-#: Src/DasherCore/DasherInterfaceBase.cpp:797
 msgid "Direct Mode"
 msgstr "Birbaşa Rejim"
 
@@ -382,219 +389,6 @@ msgstr "Əlifba:"
 msgid "Please Wait…"
 msgstr "Zəhmət olmasa Gözləyin…"
 
-#: Src/DasherCore/AbstractXMLParser.cpp:63
-#, c-format
-msgid "XML Error %s in file %s "
-msgstr "XML Xətası %s faylda %s"
-
-#: Src/DasherCore/Alphabet/AlphabetMap.cpp:116
-#, c-format
-msgid ""
-"File ends with incomplete UTF-8 character beginning 0x%x (expecting %i bytes "
-"but only %i)"
-msgstr ""
-"Fayl natamam UTF-8 simvolu ilə bitir, başlanğıc 0x%x (%i bayt gözlənilir, "
-"amma yalnız %i)"
-
-#: Src/DasherCore/Alphabet/AlphabetMap.cpp:127
-#, c-format
-msgid "Read invalid UTF-8 character 0x%x"
-msgstr "Etibarsız UTF-8 simvolu oxundu 0x%x"
-
-#: Src/DasherCore/AlphabetManager.cpp:213
-#, c-format
-msgid ""
-"Note: GameTextFile setting specifies game sentences file '%s' but this does "
-"not exist"
-msgstr ""
-"Qeyd: GameTextFile parametri oyun cümlələri faylı '%s' göstərir, lakin bu "
-"fayl mövcud deyil"
-
-#: Src/DasherCore/AlternatingDirectMode.cpp:28 Src/DasherCore/ButtonMode.cpp:28
-#: Src/DasherCore/CompassMode.cpp:28 Src/DasherCore/StylusFilter.cpp:11
-msgid "Frames over which to perform zoom"
-msgstr "Yaxınlaşdırma aparmaq üçün kadrlar"
-
-#: Src/DasherCore/AlternatingDirectMode.cpp:30 Src/DasherCore/ButtonMode.cpp:39
-#: Src/DasherCore/CompassMode.cpp:32
-msgid "Global keyboard grab"
-msgstr "Qlobal klaviatura tutma"
-
-#: Src/DasherCore/AlternatingDirectMode.cpp:34
-msgid "Alternating Direct Mode"
-msgstr "Alternativ Birbaşa Rejim"
-
-#: Src/DasherCore/ButtonMode.cpp:29
-msgid "Scan time in menu mode (0 to not scan)"
-msgstr "Menyu rejimində skan vaxtı (skan etməmək üçün 0)"
-
-#: Src/DasherCore/ButtonMode.cpp:30
-msgid "Number of forward boxes"
-msgstr "İrəli qutuların sayı"
-
-#: Src/DasherCore/ButtonMode.cpp:31
-msgid "Safety margin"
-msgstr "Təhlükəsizlik marjası"
-
-#: Src/DasherCore/ButtonMode.cpp:37
-msgid "Box non-uniformity"
-msgstr "Qutu qeyri-bərabərliyi"
-
-#: Src/DasherCore/ClickFilter.cpp:9
-msgid "Maximum Zoom"
-msgstr "Maksimum Yaxınlaşdırma"
-
-#: Src/DasherCore/ClickFilter.cpp:15
-msgid "Draw guides on screen to show area into which a click will zoom"
-msgstr "Kliklə yaxınlaşdırılacaq sahəni göstərmək üçün ekranda bələdçilər çək"
-
-#: Src/DasherCore/ClickFilter.cpp:19
-msgid "Curve lines to follow the non-linearity of the view transform"
-msgstr "Görünüş transformasiyasının qeyri-xəttiliyini izləmək üçün xətləri əy"
-
-#: Src/DasherCore/ClickFilter.h:23
-msgid "Click Mode"
-msgstr "Klik Rejimi"
-
-#: Src/DasherCore/CompassMode.cpp:30
-msgid "Right zoom"
-msgstr "Sağ yaxınlaşdırma"
-
-#: Src/DasherCore/CompassMode.cpp:38
-msgid "Compass Mode"
-msgstr "Kompas Rejimi"
-
-#: Src/DasherCore/DasherInterfaceBase.cpp:316
-#, c-format
-msgid ""
-"Could not find game sentences file for %s - check alphabet definition, or "
-"override with GameTextFile setting"
-msgstr ""
-"%s üçün oyun cümlələri faylı tapılmadı - əlifba tərifini yoxlayın və ya "
-"GameTextFile parametri ilə əvəz edin"
-
-#: Src/DasherCore/DasherInterfaceBase.cpp:786
-msgid "Normal Control"
-msgstr "Normal İdarəetmə"
-
-#: Src/DasherCore/DasherInterfaceBase.cpp:796
-msgid "Menu Mode"
-msgstr "Menyu Rejimi"
-
-#: Src/DasherCore/DefaultFilter.cpp:14
-msgid "Vertical distance from mouse/gaze to target (400=screen height)"
-msgstr "Siçan/baxışdan hədəfə şaquli məsafə (400=ekran hündürlüyü)"
-
-#: Src/DasherCore/DefaultFilter.cpp:15
-msgid "Learn offset (previous) automatically, e.g. gazetrackers"
-msgstr "Ofseti (əvvəlki) avtomatik öyrən, məsələn, baxış izləyiciləri"
-
-#: Src/DasherCore/DefaultFilter.cpp:16
-msgid ""
-"At top and bottom, scroll more and translate less (makes error-correcting "
-"easier)"
-msgstr ""
-"Yuxarıda və aşağıda daha çox sürüşdür, daha az tərcümə et (səhv düzəltməni "
-"asanlaşdırır)"
-
-#: Src/DasherCore/DefaultFilter.cpp:17
-msgid ""
-"Screen geometry (mostly for tall thin screens) - 0=old-style, 1=square no-"
-"xhair, 2=squish, 3=squish+log"
-msgstr ""
-"Ekran həndəsəsi (əsasən uzun nazik ekranlar üçün) - 0=köhnə stil, 1=kvadrat "
-"nişansız, 2=sıxışdırılmış, 3=sıxışdırılmış+log"
-
-#: Src/DasherCore/DefaultFilter.cpp:18
-msgid ""
-"Shape type: 0=disjoint rects, 1=overlapping, 2=triangles, 3=trunc-tris, "
-"4=quadrics, 5=circles"
-msgstr ""
-"Forma tipi: 0=ayrılmış düzbucaqlılar, 1=üst-üstə düşən, 2=üçbucaqlar, "
-"3=kəsilmiş üçbucaqlar, 4=kəsrlər, 5=dairələr"
-
-#: Src/DasherCore/DefaultFilter.cpp:19
-msgid ""
-"Distance from right-hand-side Y-axis, at which maximum speed is reached. "
-"(2048=xhair)"
-msgstr ""
-"Sağ tərəf Y-oxundan məsafə, burada maksimum sürətə çatılır. (2048=nişangah)"
-
-#: Src/DasherCore/DefaultFilter.cpp:20
-msgid "Hold right mouse button / key 1 to go 3/4 faster"
-msgstr "Sağ siçan düyməsini / 1-ci düyməni tutaraq 3/4 daha sürətli get"
-
-#: Src/DasherCore/DefaultFilter.cpp:21
-msgid "Use exact computation of per-frame movement (slower)"
-msgstr "Hər kadr hərəkətinin dəqiq hesablanmasını istifadə et (daha yavaş)"
-
-#: Src/DasherCore/DemoFilter.cpp:15
-msgid "Demo Mode (no input)"
-msgstr "Demo Rejimi (daxiletmə yoxdur)"
-
-#: Src/DasherCore/GameModule.cpp:8
-msgid "Filename of sentences to enter"
-msgstr "Daxil ediləcək cümlələrin fayl adı"
-
-#: Src/DasherCore/GameModule.cpp:9
-msgid "Distance of sentence from center to decide user needs help"
-msgstr "İstifadəçinin köməyə ehtiyacı olduğunu müəyyənləşdirmək üçün cümlənin mərkəzdən məsafəsi"
-
-#: Src/DasherCore/GameModule.cpp:10
-msgid "Time for which user must need help before help drawn"
-msgstr "İstifadəçinin köməyə ehtiyacı olduğu müddət, kömək göstərilməzdən əvvəl"
-
-#: Src/DasherCore/GameModule.cpp:11
-msgid "When we give help, show the shortest path to the target sentence?"
-msgstr "Kömək etdikdə, hədəf cümləyə ən qısa yolu göstər?"
-
-#: Src/DasherCore/MandarinAlphMgr.cpp:176 Src/DasherCore/RoutingAlphMgr.cpp:128
-#, c-format
-msgid ""
-"Warning: faulty alphabet definition: training-start delimiter %s must be a "
-"single unicode character. May be unable to process training file."
-msgstr ""
-"Xəbərdarlıq: qüsurlu əlifba tərifi: təlim-başlama ayırıcısı %s tək unikod simvolu olmalıdır. "
-"Təlim faylını emal etmək mümkün olmaya bilər."
-
-#: Src/DasherCore/MandarinAlphMgr.cpp:186
-#, c-format
-msgid ""
-"Warning: training file contains character '%s' as member of group '%s', but "
-"no group of that name contains the character; ignoring group specifier"
-msgstr ""
-"Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva edir, lakin "
-"bu adlı heç bir qrup bu simvolu ehtiva etmir; qrup təyinatçısı nəzərə alınmır"
-
-#: Src/DasherCore/MandarinAlphMgr.cpp:199
-#, c-format
-msgid ""
-"Warning: training file contains character '%s' as member of group '%s', but "
-"no group of that name contains the character. Dasher will not be able to "
-"learn how you want to write this character."
-msgstr ""
-"Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva edir, lakin "
-"bu adlı heç bir qrup bu simvolu ehtiva etmir. Dasher bu simvolu necə yazmaq istədiyinizi öyrənə bilməyəcək."
-
-#: Src/DasherCore/MandarinAlphMgr.cpp:200 Src/DasherCore/RoutingAlphMgr.cpp:147
-#, c-format
-msgid ""
-"Warning: training file contains character '%s' as member of group '%s', but "
-"alphabet contains several such groups. Dasher will not be able to learn how "
-"you want to write this character."
-msgstr ""
-"Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva edir, lakin "
-"əlifbada bu cür bir neçə qrup var. Dasher bu simvolu necə yazmaq istədiyinizi öyrənə bilməyəcək."
-
-#: Src/DasherCore/MandarinAlphMgr.cpp:220 Src/DasherCore/RoutingAlphMgr.cpp:164
-#, c-format
-msgid ""
-"Warning: in training file, annotation '<%s>' is followed by another "
-"annotation and will be ignored"
-msgstr ""
-"Xəbərdarlıq: təlim faylında '<%s>' annotasiyası başqa bir annotasiya ilə izlənilir və "
-"nəzərə alınmayacaq"
-
 #: Src/DasherCore/MandarinAlphMgr.cpp:247
 #, c-format
 msgid ""
@@ -606,493 +400,563 @@ msgid_plural ""
 "they should be entered, but each can be entered in several ways. Dasher will "
 "not be able to learn how you want to enter these symbols:"
 msgstr[0] ""
-"%s faylında aşağıdakı %i simvol necə daxil edilməli olduğuna dair annotasiyasız göründü, "
-"lakin bu bir neçə yolla daxil edilə bilər. Dasher bu simvolu necə daxil etmək istədiyinizi öyrənə bilməyəcək:"
+"%s faylında aşağıdakı %i simvol necə daxil edilməli olduğuna dair "
+"annotasiyasız göründü, lakin bu bir neçə yolla daxil edilə bilər. Dasher bu "
+"simvolu necə daxil etmək istədiyinizi öyrənə bilməyəcək:"
 msgstr[1] ""
-"%s faylında aşağıdakı %i simvol necə daxil edilməli olduğuna dair annotasiyasız göründü, "
-"lakin hər biri bir neçə yolla daxil edilə bilər. Dasher bu simvolları necə daxil etmək istədiyinizi öyrənə bilməyəcək:"
+"%s faylında aşağıdakı %i simvol necə daxil edilməli olduğuna dair "
+"annotasiyasız göründü, lakin hər biri bir neçə yolla daxil edilə bilər. "
+"Dasher bu simvolları necə daxil etmək istədiyinizi öyrənə bilməyəcək:"
 
-#: Src/DasherCore/MandarinAlphMgr.cpp:251
 #, c-format
-msgid ""
-"In file %s, the following %i symbols appeared without annotations saying how "
-"they should be entered, but each can be entered in several ways. Dasher will "
-"not be able to learn how you want to enter these symbols:"
-msgstr ""
-"%s faylında aşağıdakı %i simvol necə daxil edilməli olduğuna dair annotasiyasız göründü, "
-"lakin hər biri bir neçə yolla daxil edilə bilər. Dasher bu simvolları necə daxil etmək istədiyinizi öyrənə bilməyəcək:"
+#~ msgid "XML Error %s in file %s "
+#~ msgstr "XML Xətası %s faylda %s"
 
-#: Src/DasherCore/NodeCreationManager.cpp:33
-msgid "Training on User Text"
-msgstr "İstifadəçi Mətnində Təlim"
-
-#: Src/DasherCore/NodeCreationManager.cpp:33
-msgid "Training on System Text"
-msgstr "Sistem Mətnində Təlim"
-
-#: Src/DasherCore/NodeCreationManager.cpp:90
 #, c-format
-msgid ""
-"No user training text found - if you have written in \"%s\" before, this "
-"means Dasher may not be learning from previous sessions"
-msgstr ""
-"İstifadəçi təlim mətni tapılmadı - əgər əvvəllər \"%s\" ilə yazmısınızsa, bu, "
-"Dasherin əvvəlki seanslardan öyrənmədiyini bildirir"
+#~ msgid ""
+#~ "File ends with incomplete UTF-8 character beginning 0x%x (expecting %i "
+#~ "bytes but only %i)"
+#~ msgstr ""
+#~ "Fayl natamam UTF-8 simvolu ilə bitir, başlanğıc 0x%x (%i bayt gözlənilir, "
+#~ "amma yalnız %i)"
 
-#: Src/DasherCore/NodeCreationManager.cpp:91
 #, c-format
-msgid ""
-"No training text (user or system) found for \"%s\". Dasher will still work "
-"but entry will be slower. We suggest downloading a training text file from "
-"the Dasher website, or constructing your own."
-msgstr ""
-"\"%s\" üçün təlim mətni (istifadəçi və ya sistem) tapılmadı. Dasher hələ də işləyəcək, "
-"lakin daxiletmə daha yavaş olacaq. Dasher veb saytından təlim mətni faylı yükləməyi və ya "
-"özünüzünkünü yaratmağı təklif edirik."
+#~ msgid "Read invalid UTF-8 character 0x%x"
+#~ msgstr "Etibarsız UTF-8 simvolu oxundu 0x%x"
 
-#: Src/DasherCore/NodeCreationManager.cpp:97
 #, c-format
-msgid ""
-"\"%s\" does not specify training file. Dasher will work but entry will be "
-"slower. Check you have the latest version of the alphabet definition."
-msgstr ""
-"\"%s\" təlim faylını təyin etmir. Dasher işləyəcək, lakin daxiletmə daha yavaş olacaq. "
-"Əlifba tərifinin ən son versiyasına malik olduğunuzu yoxlayın."
+#~ msgid ""
+#~ "Note: GameTextFile setting specifies game sentences file '%s' but this "
+#~ "does not exist"
+#~ msgstr ""
+#~ "Qeyd: GameTextFile parametri oyun cümlələri faylı '%s' göstərir, lakin bu "
+#~ "fayl mövcud deyil"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:31
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:32
-msgid "Long press time"
-msgstr "Uzun basma vaxtı"
+#~ msgid "Frames over which to perform zoom"
+#~ msgstr "Yaxınlaşdırma aparmaq üçün kadrlar"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:33
-msgid "Double-press time"
-msgstr "İki dəfə basma vaxtı"
+#~ msgid "Global keyboard grab"
+#~ msgstr "Qlobal klaviatura tutma"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:35
-msgid "Enable backoff button"
-msgstr "Geri çəkilmə düyməsini aktivləşdir"
+#~ msgid "Alternating Direct Mode"
+#~ msgstr "Alternativ Birbaşa Rejim"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:36
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:43
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:37
-msgid "Slow startup"
-msgstr "Yavaş başlama"
+#~ msgid "Scan time in menu mode (0 to not scan)"
+#~ msgstr "Menyu rejimində skan vaxtı (skan etməmək üçün 0)"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:37
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:44
-msgid "Startup time"
-msgstr "Başlama vaxtı"
+#~ msgid "Number of forward boxes"
+#~ msgstr "İrəli qutuların sayı"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:38
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:46
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:39
-msgid "Percentage by which to automatically increase speed"
-msgstr "Sürəti avtomatik artırmaq üçün faiz"
+#~ msgid "Safety margin"
+#~ msgstr "Təhlükəsizlik marjası"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:39
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:47
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:40
-msgid "Time after which to automatically increase speed (secs)"
-msgstr "Sürəti avtomatik artırmaq üçün vaxt (saniyə)"
+#~ msgid "Box non-uniformity"
+#~ msgstr "Qutu qeyri-bərabərliyi"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:40
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:48
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:41
-msgid "Percentage by which to decrease speed upon reverse"
-msgstr "Geri dönərkən sürəti azaltmaq üçün faiz"
+#~ msgid "Maximum Zoom"
+#~ msgstr "Maksimum Yaxınlaşdırma"
 
-#: Src/DasherCore/OneButtonDynamicFilter.cpp:44
-msgid "One Button Dynamic Mode"
-msgstr "Tək Düyməli Dinamik Rejim"
+#~ msgid "Draw guides on screen to show area into which a click will zoom"
+#~ msgstr ""
+#~ "Kliklə yaxınlaşdırılacaq sahəni göstərmək üçün ekranda bələdçilər çək"
 
-#: Src/DasherCore/OneButtonFilter.cpp:12
-msgid "Scan time (each direction), in ms"
-msgstr "Skan vaxtı (hər istiqamətdə), ms ilə"
+#~ msgid "Curve lines to follow the non-linearity of the view transform"
+#~ msgstr ""
+#~ "Görünüş transformasiyasının qeyri-xəttiliyini izləmək üçün xətləri əy"
 
-#: Src/DasherCore/OneButtonFilter.cpp:13
-msgid "Factor by which to zoom in"
-msgstr "Yaxınlaşdırma faktoru"
+#~ msgid "Click Mode"
+#~ msgstr "Klik Rejimi"
 
-#: Src/DasherCore/OneButtonFilter.cpp:14
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:45
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:42
-msgid "Lag before user actually pushes button (ms)"
-msgstr "İstifadəçi düyməni basmazdan əvvəl gecikmə (ms)"
+#~ msgid "Right zoom"
+#~ msgstr "Sağ yaxınlaşdırma"
 
-#: Src/DasherCore/OneDimensionalFilter.h:12
-msgid "One Dimensional Mode"
-msgstr "Tək Ölçülü Rejim"
+#~ msgid "Compass Mode"
+#~ msgstr "Kompas Rejimi"
 
-#: Src/DasherCore/RoutingAlphMgr.cpp:146
 #, c-format
-msgid ""
-"Warning: training file contains character '%s' as member of group '%s', but "
-"no group of that name contains the character. Ignoring group specifier."
-msgstr ""
-"Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva edir, lakin "
-"bu adlı heç bir qrup bu simvolu ehtiva etmir. Qrup təyinatçısı nəzərə alınmır."
+#~ msgid ""
+#~ "Could not find game sentences file for %s - check alphabet definition, or "
+#~ "override with GameTextFile setting"
+#~ msgstr ""
+#~ "%s üçün oyun cümlələri faylı tapılmadı - əlifba tərifini yoxlayın və ya "
+#~ "GameTextFile parametri ilə əvəz edin"
 
-#: Src/DasherCore/SettingsStore.cpp:100 Src/Gtk2/DasherAppSettings.cpp:127
-#: Src/Gtk2/DasherAppSettings.cpp:131
-msgid "true"
-msgstr "doğru"
+#~ msgid "Normal Control"
+#~ msgstr "Normal İdarəetmə"
 
-#: Src/DasherCore/SettingsStore.cpp:100
-msgid "True"
-msgstr "Doğru"
+#~ msgid "Menu Mode"
+#~ msgstr "Menyu Rejimi"
 
-#: Src/DasherCore/SettingsStore.cpp:102 Src/Gtk2/DasherAppSettings.cpp:127
-#: Src/Gtk2/DasherAppSettings.cpp:131
-msgid "false"
-msgstr "yanlış"
+#~ msgid "Vertical distance from mouse/gaze to target (400=screen height)"
+#~ msgstr "Siçan/baxışdan hədəfə şaquli məsafə (400=ekran hündürlüyü)"
 
-#: Src/DasherCore/SettingsStore.cpp:102
-msgid "False"
-msgstr "Yanlış"
+#~ msgid "Learn offset (previous) automatically, e.g. gazetrackers"
+#~ msgstr "Ofseti (əvvəlki) avtomatik öyrən, məsələn, baxış izləyiciləri"
 
-#: Src/DasherCore/SettingsStore.cpp:108
-msgid "boolean value must be specified as 'true' or 'false'."
-msgstr "bool dəyəri 'doğru' və ya 'yanlış' kimi təyin edilməlidir."
+#~ msgid ""
+#~ "At top and bottom, scroll more and translate less (makes error-correcting "
+#~ "easier)"
+#~ msgstr ""
+#~ "Yuxarıda və aşağıda daha çox sürüşdür, daha az tərcümə et (səhv "
+#~ "düzəltməni asanlaşdırır)"
 
-#: Src/DasherCore/SettingsStore.cpp:130
-msgid "unknown option, use \"--help-options\" for more information."
-msgstr "naməlum parametr, əlavə məlumat üçün \"--help-options\" istifadə edin."
+#~ msgid ""
+#~ "Screen geometry (mostly for tall thin screens) - 0=old-style, 1=square no-"
+#~ "xhair, 2=squish, 3=squish+log"
+#~ msgstr ""
+#~ "Ekran həndəsəsi (əsasən uzun nazik ekranlar üçün) - 0=köhnə stil, "
+#~ "1=kvadrat nişansız, 2=sıxışdırılmış, 3=sıxışdırılmış+log"
 
-#: Src/DasherCore/SocketInputBase.cpp:27
-msgid "Port:"
-msgstr "Port:"
+#~ msgid ""
+#~ "Shape type: 0=disjoint rects, 1=overlapping, 2=triangles, 3=trunc-tris, "
+#~ "4=quadrics, 5=circles"
+#~ msgstr ""
+#~ "Forma tipi: 0=ayrılmış düzbucaqlılar, 1=üst-üstə düşən, 2=üçbucaqlar, "
+#~ "3=kəsilmiş üçbucaqlar, 4=kəsrlər, 5=dairələr"
 
-#: Src/DasherCore/SocketInputBase.cpp:28
-msgid "X label:"
-msgstr "X etiketi:"
+#~ msgid ""
+#~ "Distance from right-hand-side Y-axis, at which maximum speed is reached. "
+#~ "(2048=xhair)"
+#~ msgstr ""
+#~ "Sağ tərəf Y-oxundan məsafə, burada maksimum sürətə çatılır. "
+#~ "(2048=nişangah)"
 
-#: Src/DasherCore/SocketInputBase.cpp:29
-msgid "X minimum:"
-msgstr "X minimum:"
+#~ msgid "Hold right mouse button / key 1 to go 3/4 faster"
+#~ msgstr "Sağ siçan düyməsini / 1-ci düyməni tutaraq 3/4 daha sürətli get"
 
-#: Src/DasherCore/SocketInputBase.cpp:30
-msgid "X maximum:"
-msgstr "X maksimum:"
+#~ msgid "Use exact computation of per-frame movement (slower)"
+#~ msgstr "Hər kadr hərəkətinin dəqiq hesablanmasını istifadə et (daha yavaş)"
 
-#: Src/DasherCore/SocketInputBase.cpp:31
-msgid "Y label:"
-msgstr "Y etiketi:"
+#~ msgid "Demo Mode (no input)"
+#~ msgstr "Demo Rejimi (daxiletmə yoxdur)"
 
-#: Src/DasherCore/SocketInputBase.cpp:32
-msgid "Y minimum:"
-msgstr "Y minimum:"
+#~ msgid "Filename of sentences to enter"
+#~ msgstr "Daxil ediləcək cümlələrin fayl adı"
 
-#: Src/DasherCore/SocketInputBase.cpp:33
-msgid "Y maximum:"
-msgstr "Y maksimum:"
+#~ msgid "Distance of sentence from center to decide user needs help"
+#~ msgstr ""
+#~ "İstifadəçinin köməyə ehtiyacı olduğunu müəyyənləşdirmək üçün cümlənin "
+#~ "mərkəzdən məsafəsi"
 
-#: Src/DasherCore/SocketInputBase.cpp:34
-msgid "Print socket-related debugging information to console:"
-msgstr "Soketlə bağlı sazlama məlumatlarını konsola çap et:"
+#~ msgid "Time for which user must need help before help drawn"
+#~ msgstr ""
+#~ "İstifadəçinin köməyə ehtiyacı olduğu müddət, kömək göstərilməzdən əvvəl"
 
-#: Src/DasherCore/SocketInputBase.cpp:38
-msgid "Socket Input"
-msgstr "Soket Daxiletmə"
+#~ msgid "When we give help, show the shortest path to the target sentence?"
+#~ msgstr "Kömək etdikdə, hədəf cümləyə ən qısa yolu göstər?"
 
-#: Src/DasherCore/SocketInputBase.cpp:108
-msgid "Error creating socket"
-msgstr "Soket yaratma xətası"
-
-#: Src/DasherCore/SocketInputBase.cpp:116
-msgid "Error binding to socket - already in use?"
-msgstr "Soketə bağlanma xətası - artıq istifadədədir?"
-
-#: Src/DasherCore/SocketInputBase.cpp:169
 #, c-format
-msgid "Warning truncating socket input label '%s' to %i characters."
-msgstr "Xəbərdarlıq: soket daxiletmə etiketi '%s' %i simvola qədər kəsilir."
+#~ msgid ""
+#~ "Warning: faulty alphabet definition: training-start delimiter %s must be "
+#~ "a single unicode character. May be unable to process training file."
+#~ msgstr ""
+#~ "Xəbərdarlıq: qüsurlu əlifba tərifi: təlim-başlama ayırıcısı %s tək unikod "
+#~ "simvolu olmalıdır. Təlim faylını emal etmək mümkün olmaya bilər."
 
-#: Src/DasherCore/SocketInputBase.cpp:195
-msgid "Socket input: Error reading from socket"
-msgstr "Soket daxiletmə: Soketdən oxuma xətası"
-
-#: Src/DasherCore/SocketInputBase.cpp:297
 #, c-format
-msgid "Dasher Socket Input error: %s: %s"
-msgstr "Dasher Soket Daxiletmə xətası: %s: %s"
+#~ msgid ""
+#~ "Warning: training file contains character '%s' as member of group '%s', "
+#~ "but no group of that name contains the character; ignoring group specifier"
+#~ msgstr ""
+#~ "Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva "
+#~ "edir, lakin bu adlı heç bir qrup bu simvolu ehtiva etmir; qrup "
+#~ "təyinatçısı nəzərə alınmır"
 
-#: Src/DasherCore/SocketInput.cpp:31
-msgid "Dasher socket input: failed to launch reader thread."
-msgstr "Dasher soket daxiletmə: oxuyucu axını başlatmaq alınmadı."
-
-#: Src/DasherCore/StylusFilter.cpp:10
-msgid "Max time for a 'tap' (anything longer is held)"
-msgstr "'Toxunma' üçün maksimum vaxt (daha uzun olan tutulur)"
-
-#: Src/DasherCore/StylusFilter.h:12
-msgid "Stylus Control"
-msgstr "Stilus İdarəetmə"
-
-#: Src/DasherCore/Trainer.cpp:34
 #, c-format
-msgid ""
-"Warning: faulty alphabet definition, escape sequence %s must be a single "
-"unicode character. This may worsen Dasher's text prediction."
-msgstr ""
-"Xəbərdarlıq: qüsurlu əlifba tərifi, qaçış ardıcıllığı %s tək unikod simvolu olmalıdır. "
-"Bu, Dasherin mətn proqnozlaşdırmasını pisləşdirə bilər."
+#~ msgid ""
+#~ "Warning: training file contains character '%s' as member of group '%s', "
+#~ "but no group of that name contains the character. Dasher will not be able "
+#~ "to learn how you want to write this character."
+#~ msgstr ""
+#~ "Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva "
+#~ "edir, lakin bu adlı heç bir qrup bu simvolu ehtiva etmir. Dasher bu "
+#~ "simvolu necə yazmaq istədiyinizi öyrənə bilməyəcək."
 
-#: Src/DasherCore/Trainer.cpp:101
 #, c-format
-msgid "Unable to open file \"%s\" for reading"
-msgstr "\"%s\" faylını oxumaq üçün açmaq mümkün olmadı"
+#~ msgid ""
+#~ "Warning: training file contains character '%s' as member of group '%s', "
+#~ "but alphabet contains several such groups. Dasher will not be able to "
+#~ "learn how you want to write this character."
+#~ msgstr ""
+#~ "Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva "
+#~ "edir, lakin əlifbada bu cür bir neçə qrup var. Dasher bu simvolu necə "
+#~ "yazmaq istədiyinizi öyrənə bilməyəcək."
 
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:30
-msgid "Button offset"
-msgstr "Düymə ofseti"
-
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:35
-msgid "Multiple press interval"
-msgstr "Çoxsaylı basma intervalı"
-
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:37
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:36
-msgid "Enable backoff and start/stop buttons"
-msgstr "Geri çəkilmə və başla/dayan düymələrini aktivləşdir"
-
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:39
-msgid "Reverse up and down buttons"
-msgstr "Yuxarı və aşağı düymələri tərsinə çevir"
-
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:42
-msgid "Double-click is opposite up/down — triple to reverse"
-msgstr "İki dəfə klik yuxarı/aşağı əksidir — tərsinə üç dəfə"
-
-#: Src/DasherCore/TwoButtonDynamicFilter.cpp:52
-msgid "Two Button Dynamic Mode"
-msgstr "İki Düyməli Dinamik Rejim"
-
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:30
-msgid "Offset for outer (second) button"
-msgstr "Xarici (ikinci) düymə üçün ofset"
-
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:31
-msgid "Distance between down markers (long gap)"
-msgstr "Aşağı işarələr arasındakı məsafə (uzun boşluq)"
-
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:32
-msgid "Distance between up markers, as percentage of long gap"
-msgstr "Yuxarı işarələr arasındakı məsafə, uzun boşluğun faizi kimi"
-
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:33
-msgid "Tolerance for inaccurate timing of button pushes (in ms)"
-msgstr "Düymə basmalarının qeyri-dəqiq vaxtına dözümlülük (ms ilə)"
-
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:34
-msgid ""
-"Use push and release times of single press rather than push times of two "
-"presses"
-msgstr ""
-"İki basma vaxtı əvəzinə tək basmanın basma və buraxma vaxtlarını istifadə et"
-
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:38
-msgid "Slow startup time"
-msgstr "Yavaş başlama vaxtı"
-
-#: Src/DasherCore/TwoPushDynamicFilter.cpp:46
-msgid "Two-push Dynamic Mode (New One Button)"
-msgstr "İki Basma Dinamik Rejimi (Yeni Tək Düymə)"
-
-#: Src/Gtk2/DasherAppSettings.cpp:124
-msgid "Boolean parameters"
-msgstr "Bool parametrləri"
-
-#: Src/Gtk2/DasherAppSettings.cpp:124 Src/Gtk2/DasherAppSettings.cpp:135
-#: Src/Gtk2/DasherAppSettings.cpp:146
-msgid "Default"
-msgstr "Defolt"
-
-#: Src/Gtk2/DasherAppSettings.cpp:124 Src/Gtk2/DasherAppSettings.cpp:135
-#: Src/Gtk2/DasherAppSettings.cpp:146
-msgid "Description"
-msgstr "Təsvir"
-
-#: Src/Gtk2/DasherAppSettings.cpp:135
-msgid "Integer parameters"
-msgstr "Tam ədəd parametrləri"
-
-#: Src/Gtk2/DasherAppSettings.cpp:146
-msgid "String parameters"
-msgstr "Sətir parametrləri"
-
-#: Src/Gtk2/DasherAppSettings.cpp:161
-msgid "Version"
-msgstr "Versiya"
-
-#: Src/Gtk2/DasherAppSettings.cpp:163
-msgid "License"
-msgstr "Lisenziya"
-
-#: Src/Gtk2/dasher_editor.cpp:796 Src/Gtk2/dasher_editor.cpp:830
-#: Src/Gtk2/dasher_main.cpp:751
-msgid "Select File"
-msgstr "Fayl Seç"
-
-#: Src/Gtk2/dasher_editor.cpp:799 Src/Gtk2/dasher_main.cpp:448
-#: Src/Gtk2/dasher_main.cpp:754
-msgid "_Open"
-msgstr "_Aç"
-
-#: Src/Gtk2/dasher_editor.cpp:801 Src/Gtk2/dasher_editor.cpp:835
-#: Src/Gtk2/dasher_main.cpp:447 Src/Gtk2/dasher_main.cpp:755
-msgid "_Cancel"
-msgstr "_Ləğv et"
-
-#: Src/Gtk2/dasher_editor.cpp:833
-msgid "_Save"
-msgstr "_Yadda saxla"
-
-#: Src/Gtk2/dasher_main.cpp:225
-msgid "option setting is missing \"=\"."
-msgstr "parametr təyinatında \"=\" işarəsi yoxdur."
-
-#: Src/Gtk2/dasher_main.cpp:241
-msgid "Invalid option string specified"
-msgstr "Etibarsız parametr sətri təyin edilib"
-
-#: Src/Gtk2/dasher_main.cpp:505
-msgid ""
-"Welcome to Dasher Game Mode! Game Mode is a fun way to practice entering "
-"text in Dasher. Please select a training text to play with:"
-msgstr ""
-"Dasher Oyun Rejiminə Xoş Gəlmisiniz! Oyun Rejimi Dasherdə mətn daxil etməyi "
-"məşq etmək üçün əyləncəli bir yoldur. Zəhmət olmasa, oynamaq üçün təlim mətni seçin:"
-
-#: Src/Gtk2/dasher_main.cpp:507
-msgid "Use Default"
-msgstr "Defoltu İstifadə Et"
-
-#: Src/Gtk2/dasher_main.cpp:508
-msgid "Choose File..."
-msgstr "Fayl Seç..."
-
-#: Src/Gtk2/dasher_main.cpp:509
-msgid "Cancel"
-msgstr "Ləğv et"
-
-#: Src/Gtk2/dasher_main.cpp:532
-msgid ""
-"Are you sure you wish to turn off game mode? All unsaved changes will be "
-"lost."
-msgstr ""
-"Oyun rejimini söndürmək istədiyinizə əminsinizmi? Yadda saxlanılmamış bütün "
-"dəyişikliklər itiriləcək."
-
-#: Src/Gtk2/dasher_main.cpp:534
-msgid "No"
-msgstr "Xeyr"
-
-#: Src/Gtk2/dasher_main.cpp:535
-msgid "Yes"
-msgstr "Bəli"
-
-#: Src/Gtk2/dasher_main.cpp:797
 #, c-format
-msgid ""
-"Do you want to save your changes to %s?\n"
-"\n"
-"Your changes will be lost if you don't save them."
-msgstr ""
-"%s üçün dəyişikliklərinizi yadda saxlamaq istəyirsinizmi?\n"
-"\n"
-"Əgər yadda saxlamasanız, dəyişiklikləriniz itiriləcək."
+#~ msgid ""
+#~ "Warning: in training file, annotation '<%s>' is followed by another "
+#~ "annotation and will be ignored"
+#~ msgstr ""
+#~ "Xəbərdarlıq: təlim faylında '<%s>' annotasiyası başqa bir annotasiya ilə "
+#~ "izlənilir və nəzərə alınmayacaq"
 
-#: Src/Gtk2/dasher_main.cpp:804
-msgid ""
-"Do you want to save your changes?\n"
-"\n"
-"Your changes will be lost if you don't save them."
-msgstr ""
-"Dəyişikliklərinizi yadda saxlamaq istəyirsinizmi?\n"
-"\n"
-"Əgər yadda saxlamasanız, dəyişiklikləriniz itiriləcək."
-
-#: Src/Gtk2/dasher_main.cpp:810
-msgid "Quit without saving"
-msgstr "Yadda saxlamadan çıx"
-
-#: Src/Gtk2/dasher_main.cpp:811 Src/Gtk2/dasher_main.cpp:834
-msgid "Don't quit"
-msgstr "Çıxma"
-
-#: Src/Gtk2/dasher_main.cpp:812
-msgid "Save and quit"
-msgstr "Yadda saxla və çıx"
-
-#: Src/Gtk2/dasher_main.cpp:831
-msgid "Are you sure you wish to quit?"
-msgstr "Çıxmaq istədiyinizə əminsinizmi?"
-
-#: Src/Gtk2/dasher_main.cpp:877
-msgid "Unable to open help file"
-msgstr "Kömək faylını açmaq mümkün olmadı"
-
-#: Src/Gtk2/dasher_main.cpp:928
-msgid "Dasher is a predictive text entry application"
-msgstr "Dasher proqnozlaşdırıcı mətn daxiletmə tətbiqidir"
-
-#: Src/Gtk2/dasher_main.cpp:933
-msgid "translator-credits"
-msgstr "tərcüməçi-təşəkkürlər"
-
-#: Src/Gtk2/module_settings_window.cpp:77
-msgid "_Close"
-msgstr "_Bağla"
-
-#: Src/Gtk2/module_settings_window.cpp:88
-msgid "Dasher Module Options"
-msgstr "Dasher Modul Seçimləri"
-
-#: Src/Gtk2/module_settings_window.cpp:94
 #, c-format
-msgid "%s Options:"
-msgstr "%s Seçimləri:"
+#~ msgid ""
+#~ "In file %s, the following %i symbols appeared without annotations saying "
+#~ "how they should be entered, but each can be entered in several ways. "
+#~ "Dasher will not be able to learn how you want to enter these symbols:"
+#~ msgstr ""
+#~ "%s faylında aşağıdakı %i simvol necə daxil edilməli olduğuna dair "
+#~ "annotasiyasız göründü, lakin hər biri bir neçə yolla daxil edilə bilər. "
+#~ "Dasher bu simvolları necə daxil etmək istədiyinizi öyrənə bilməyəcək:"
 
-#: Src/Gtk2/mouse_input.h:14
-msgid "Mouse Input"
-msgstr "Siçan Daxiletmə"
+#~ msgid "Training on User Text"
+#~ msgstr "İstifadəçi Mətnində Təlim"
 
-#: Src/Gtk2/mouse_input.h:44
-msgid "Pixels covering Y range"
-msgstr "Y diapazonunu əhatə edən piksellər"
+#~ msgid "Training on System Text"
+#~ msgstr "Sistem Mətnində Təlim"
 
-#: Src/Gtk2/mouse_input.h:51
-msgid "One Dimensional Mouse Input"
-msgstr "Tək Ölçülü Siçan Daxiletmə"
+#, c-format
+#~ msgid ""
+#~ "No user training text found - if you have written in \"%s\" before, this "
+#~ "means Dasher may not be learning from previous sessions"
+#~ msgstr ""
+#~ "İstifadəçi təlim mətni tapılmadı - əgər əvvəllər \"%s\" ilə yazmısınızsa, "
+#~ "bu, Dasherin əvvəlki seanslardan öyrənmədiyini bildirir"
 
-#: Src/Gtk2/Preferences.cpp:402
-msgid "Action"
-msgstr "Hərəkət"
+#, c-format
+#~ msgid ""
+#~ "No training text (user or system) found for \"%s\". Dasher will still "
+#~ "work but entry will be slower. We suggest downloading a training text "
+#~ "file from the Dasher website, or constructing your own."
+#~ msgstr ""
+#~ "\"%s\" üçün təlim mətni (istifadəçi və ya sistem) tapılmadı. Dasher hələ "
+#~ "də işləyəcək, lakin daxiletmə daha yavaş olacaq. Dasher veb saytından "
+#~ "təlim mətni faylı yükləməyi və ya özünüzünkünü yaratmağı təklif edirik."
 
-#: Src/main.cc:133
-msgid "Application style (traditional, direct, compose or fullscreen)"
-msgstr "Tətbiq stili (ənənəvi, birbaşa, kompozisiya və ya tam ekran)"
+#, c-format
+#~ msgid ""
+#~ "\"%s\" does not specify training file. Dasher will work but entry will be "
+#~ "slower. Check you have the latest version of the alphabet definition."
+#~ msgstr ""
+#~ "\"%s\" təlim faylını təyin etmir. Dasher işləyəcək, lakin daxiletmə daha "
+#~ "yavaş olacaq. Əlifba tərifinin ən son versiyasına malik olduğunuzu "
+#~ "yoxlayın."
 
-#: Src/main.cc:135
-msgid "Override stored options"
-msgstr "Saxlanılan parametrləri ləğv et"
+#~ msgid "Long press time"
+#~ msgstr "Uzun basma vaxtı"
 
-#: Src/main.cc:136
-msgid "XML configuration file name"
-msgstr "XML konfiqurasiya faylının adı"
+#~ msgid "Double-press time"
+#~ msgstr "İki dəfə basma vaxtı"
 
-#: Src/main.cc:138
-msgid "Describe \"--options\"."
-msgstr "\"--options\" təsvir et."
+#~ msgid "Enable backoff button"
+#~ msgstr "Geri çəkilmə düyməsini aktivləşdir"
 
-#: Src/main.cc:140
-msgid "Show the version details."
-msgstr "Versiya təfərrüatlarını göstər."
+#~ msgid "Slow startup"
+#~ msgstr "Yavaş başlama"
 
-#: Src/main.cc:146
-msgid "- A text input application honouring accessibility"
-msgstr "- Əlçatanlığa hörmət edən mətn daxiletmə tətbiqi"
+#~ msgid "Startup time"
+#~ msgstr "Başlama vaxtı"
 
-#: Src/main.cc:153
-msgid "Try 'dasher --help' for more information."
-msgstr "Əlavə məlumat üçün 'dasher --help' cəhd edin."
+#~ msgid "Percentage by which to automatically increase speed"
+#~ msgstr "Sürəti avtomatik artırmaq üçün faiz"
+
+#~ msgid "Time after which to automatically increase speed (secs)"
+#~ msgstr "Sürəti avtomatik artırmaq üçün vaxt (saniyə)"
+
+#~ msgid "Percentage by which to decrease speed upon reverse"
+#~ msgstr "Geri dönərkən sürəti azaltmaq üçün faiz"
+
+#~ msgid "One Button Dynamic Mode"
+#~ msgstr "Tək Düyməli Dinamik Rejim"
+
+#~ msgid "Scan time (each direction), in ms"
+#~ msgstr "Skan vaxtı (hər istiqamətdə), ms ilə"
+
+#~ msgid "Factor by which to zoom in"
+#~ msgstr "Yaxınlaşdırma faktoru"
+
+#~ msgid "Lag before user actually pushes button (ms)"
+#~ msgstr "İstifadəçi düyməni basmazdan əvvəl gecikmə (ms)"
+
+#~ msgid "One Dimensional Mode"
+#~ msgstr "Tək Ölçülü Rejim"
+
+#, c-format
+#~ msgid ""
+#~ "Warning: training file contains character '%s' as member of group '%s', "
+#~ "but no group of that name contains the character. Ignoring group "
+#~ "specifier."
+#~ msgstr ""
+#~ "Xəbərdarlıq: təlim faylı '%s' simvolunu '%s' qrupunun üzvü kimi ehtiva "
+#~ "edir, lakin bu adlı heç bir qrup bu simvolu ehtiva etmir. Qrup "
+#~ "təyinatçısı nəzərə alınmır."
+
+#~ msgid "true"
+#~ msgstr "doğru"
+
+#~ msgid "True"
+#~ msgstr "Doğru"
+
+#~ msgid "false"
+#~ msgstr "yanlış"
+
+#~ msgid "False"
+#~ msgstr "Yanlış"
+
+#~ msgid "boolean value must be specified as 'true' or 'false'."
+#~ msgstr "bool dəyəri 'doğru' və ya 'yanlış' kimi təyin edilməlidir."
+
+#~ msgid "unknown option, use \"--help-options\" for more information."
+#~ msgstr ""
+#~ "naməlum parametr, əlavə məlumat üçün \"--help-options\" istifadə edin."
+
+#~ msgid "Port:"
+#~ msgstr "Port:"
+
+#~ msgid "X label:"
+#~ msgstr "X etiketi:"
+
+#~ msgid "X minimum:"
+#~ msgstr "X minimum:"
+
+#~ msgid "X maximum:"
+#~ msgstr "X maksimum:"
+
+#~ msgid "Y label:"
+#~ msgstr "Y etiketi:"
+
+#~ msgid "Y minimum:"
+#~ msgstr "Y minimum:"
+
+#~ msgid "Y maximum:"
+#~ msgstr "Y maksimum:"
+
+#~ msgid "Print socket-related debugging information to console:"
+#~ msgstr "Soketlə bağlı sazlama məlumatlarını konsola çap et:"
+
+#~ msgid "Socket Input"
+#~ msgstr "Soket Daxiletmə"
+
+#~ msgid "Error creating socket"
+#~ msgstr "Soket yaratma xətası"
+
+#~ msgid "Error binding to socket - already in use?"
+#~ msgstr "Soketə bağlanma xətası - artıq istifadədədir?"
+
+#, c-format
+#~ msgid "Warning truncating socket input label '%s' to %i characters."
+#~ msgstr "Xəbərdarlıq: soket daxiletmə etiketi '%s' %i simvola qədər kəsilir."
+
+#~ msgid "Socket input: Error reading from socket"
+#~ msgstr "Soket daxiletmə: Soketdən oxuma xətası"
+
+#, c-format
+#~ msgid "Dasher Socket Input error: %s: %s"
+#~ msgstr "Dasher Soket Daxiletmə xətası: %s: %s"
+
+#~ msgid "Dasher socket input: failed to launch reader thread."
+#~ msgstr "Dasher soket daxiletmə: oxuyucu axını başlatmaq alınmadı."
+
+#~ msgid "Max time for a 'tap' (anything longer is held)"
+#~ msgstr "'Toxunma' üçün maksimum vaxt (daha uzun olan tutulur)"
+
+#~ msgid "Stylus Control"
+#~ msgstr "Stilus İdarəetmə"
+
+#, c-format
+#~ msgid ""
+#~ "Warning: faulty alphabet definition, escape sequence %s must be a single "
+#~ "unicode character. This may worsen Dasher's text prediction."
+#~ msgstr ""
+#~ "Xəbərdarlıq: qüsurlu əlifba tərifi, qaçış ardıcıllığı %s tək unikod "
+#~ "simvolu olmalıdır. Bu, Dasherin mətn proqnozlaşdırmasını pisləşdirə bilər."
+
+#, c-format
+#~ msgid "Unable to open file \"%s\" for reading"
+#~ msgstr "\"%s\" faylını oxumaq üçün açmaq mümkün olmadı"
+
+#~ msgid "Button offset"
+#~ msgstr "Düymə ofseti"
+
+#~ msgid "Multiple press interval"
+#~ msgstr "Çoxsaylı basma intervalı"
+
+#~ msgid "Enable backoff and start/stop buttons"
+#~ msgstr "Geri çəkilmə və başla/dayan düymələrini aktivləşdir"
+
+#~ msgid "Reverse up and down buttons"
+#~ msgstr "Yuxarı və aşağı düymələri tərsinə çevir"
+
+#~ msgid "Double-click is opposite up/down — triple to reverse"
+#~ msgstr "İki dəfə klik yuxarı/aşağı əksidir — tərsinə üç dəfə"
+
+#~ msgid "Two Button Dynamic Mode"
+#~ msgstr "İki Düyməli Dinamik Rejim"
+
+#~ msgid "Offset for outer (second) button"
+#~ msgstr "Xarici (ikinci) düymə üçün ofset"
+
+#~ msgid "Distance between down markers (long gap)"
+#~ msgstr "Aşağı işarələr arasındakı məsafə (uzun boşluq)"
+
+#~ msgid "Distance between up markers, as percentage of long gap"
+#~ msgstr "Yuxarı işarələr arasındakı məsafə, uzun boşluğun faizi kimi"
+
+#~ msgid "Tolerance for inaccurate timing of button pushes (in ms)"
+#~ msgstr "Düymə basmalarının qeyri-dəqiq vaxtına dözümlülük (ms ilə)"
+
+#~ msgid ""
+#~ "Use push and release times of single press rather than push times of two "
+#~ "presses"
+#~ msgstr ""
+#~ "İki basma vaxtı əvəzinə tək basmanın basma və buraxma vaxtlarını istifadə "
+#~ "et"
+
+#~ msgid "Slow startup time"
+#~ msgstr "Yavaş başlama vaxtı"
+
+#~ msgid "Two-push Dynamic Mode (New One Button)"
+#~ msgstr "İki Basma Dinamik Rejimi (Yeni Tək Düymə)"
+
+#~ msgid "Boolean parameters"
+#~ msgstr "Bool parametrləri"
+
+#~ msgid "Default"
+#~ msgstr "Defolt"
+
+#~ msgid "Description"
+#~ msgstr "Təsvir"
+
+#~ msgid "Integer parameters"
+#~ msgstr "Tam ədəd parametrləri"
+
+#~ msgid "String parameters"
+#~ msgstr "Sətir parametrləri"
+
+#~ msgid "Version"
+#~ msgstr "Versiya"
+
+#~ msgid "License"
+#~ msgstr "Lisenziya"
+
+#~ msgid "Select File"
+#~ msgstr "Fayl Seç"
+
+#~ msgid "_Open"
+#~ msgstr "_Aç"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Ləğv et"
+
+#~ msgid "_Save"
+#~ msgstr "_Yadda saxla"
+
+#~ msgid "option setting is missing \"=\"."
+#~ msgstr "parametr təyinatında \"=\" işarəsi yoxdur."
+
+#~ msgid "Invalid option string specified"
+#~ msgstr "Etibarsız parametr sətri təyin edilib"
+
+#~ msgid ""
+#~ "Welcome to Dasher Game Mode! Game Mode is a fun way to practice entering "
+#~ "text in Dasher. Please select a training text to play with:"
+#~ msgstr ""
+#~ "Dasher Oyun Rejiminə Xoş Gəlmisiniz! Oyun Rejimi Dasherdə mətn daxil "
+#~ "etməyi məşq etmək üçün əyləncəli bir yoldur. Zəhmət olmasa, oynamaq üçün "
+#~ "təlim mətni seçin:"
+
+#~ msgid "Use Default"
+#~ msgstr "Defoltu İstifadə Et"
+
+#~ msgid "Choose File..."
+#~ msgstr "Fayl Seç..."
+
+#~ msgid "Cancel"
+#~ msgstr "Ləğv et"
+
+#~ msgid ""
+#~ "Are you sure you wish to turn off game mode? All unsaved changes will be "
+#~ "lost."
+#~ msgstr ""
+#~ "Oyun rejimini söndürmək istədiyinizə əminsinizmi? Yadda saxlanılmamış "
+#~ "bütün dəyişikliklər itiriləcək."
+
+#~ msgid "No"
+#~ msgstr "Xeyr"
+
+#~ msgid "Yes"
+#~ msgstr "Bəli"
+
+#, c-format
+#~ msgid ""
+#~ "Do you want to save your changes to %s?\n"
+#~ "\n"
+#~ "Your changes will be lost if you don't save them."
+#~ msgstr ""
+#~ "%s üçün dəyişikliklərinizi yadda saxlamaq istəyirsinizmi?\n"
+#~ "\n"
+#~ "Əgər yadda saxlamasanız, dəyişiklikləriniz itiriləcək."
+
+#~ msgid ""
+#~ "Do you want to save your changes?\n"
+#~ "\n"
+#~ "Your changes will be lost if you don't save them."
+#~ msgstr ""
+#~ "Dəyişikliklərinizi yadda saxlamaq istəyirsinizmi?\n"
+#~ "\n"
+#~ "Əgər yadda saxlamasanız, dəyişiklikləriniz itiriləcək."
+
+#~ msgid "Quit without saving"
+#~ msgstr "Yadda saxlamadan çıx"
+
+#~ msgid "Don't quit"
+#~ msgstr "Çıxma"
+
+#~ msgid "Save and quit"
+#~ msgstr "Yadda saxla və çıx"
+
+#~ msgid "Are you sure you wish to quit?"
+#~ msgstr "Çıxmaq istədiyinizə əminsinizmi?"
+
+#~ msgid "Unable to open help file"
+#~ msgstr "Kömək faylını açmaq mümkün olmadı"
+
+#~ msgid "Dasher is a predictive text entry application"
+#~ msgstr "Dasher proqnozlaşdırıcı mətn daxiletmə tətbiqidir"
+
+#~ msgid "translator-credits"
+#~ msgstr "tərcüməçi-təşəkkürlər"
+
+#~ msgid "_Close"
+#~ msgstr "_Bağla"
+
+#~ msgid "Dasher Module Options"
+#~ msgstr "Dasher Modul Seçimləri"
+
+#, c-format
+#~ msgid "%s Options:"
+#~ msgstr "%s Seçimləri:"
+
+#~ msgid "Mouse Input"
+#~ msgstr "Siçan Daxiletmə"
+
+#~ msgid "Pixels covering Y range"
+#~ msgstr "Y diapazonunu əhatə edən piksellər"
+
+#~ msgid "One Dimensional Mouse Input"
+#~ msgstr "Tək Ölçülü Siçan Daxiletmə"
+
+#~ msgid "Action"
+#~ msgstr "Hərəkət"
+
+#~ msgid "Application style (traditional, direct, compose or fullscreen)"
+#~ msgstr "Tətbiq stili (ənənəvi, birbaşa, kompozisiya və ya tam ekran)"
+
+#~ msgid "Override stored options"
+#~ msgstr "Saxlanılan parametrləri ləğv et"
+
+#~ msgid "XML configuration file name"
+#~ msgstr "XML konfiqurasiya faylının adı"
+
+#~ msgid "Describe \"--options\"."
+#~ msgstr "\"--options\" təsvir et."
+
+#~ msgid "Show the version details."
+#~ msgstr "Versiya təfərrüatlarını göstər."
+
+#~ msgid "- A text input application honouring accessibility"
+#~ msgstr "- Əlçatanlığa hörmət edən mətn daxiletmə tətbiqi"
+
+#~ msgid "Try 'dasher --help' for more information."
+#~ msgstr "Əlavə məlumat üçün 'dasher --help' cəhd edin."
